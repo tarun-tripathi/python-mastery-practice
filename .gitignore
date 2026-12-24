@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# files created by the examples
+*.db
+*.log
+*.pkl
+/*.txt
+!requirements.txt
+/*.csv
+/*.json
+/mymath.py
+/guard.py
+/shapes/
